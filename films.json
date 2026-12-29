@@ -631,6 +631,27 @@
         }
       },
       "ajoutePar": "Stéphane"
+    },
+    {
+      "id": "fmy8gyrfg5o0l6",
+      "titre": "Hollywoodland",
+      "format": "DVD",
+      "type": "film",
+      "annee": 2006,
+      "titreOriginal": "Hollywoodland",
+      "duree": 126,
+      "realisateur": "Allen Coulter",
+      "genres": "Crime, Drame, Mystère",
+      "acteurs": "Adrien Brody, Diane Lane, Ben Affleck, Bob Hoskins, Robin Tunney",
+      "synopsis": "16 juin 1959. L'acteur George Reeves, le héros du feuilleton télévisé Les Aventures de Superman, est abattu d'une balle dans sa maison des collines de Hollywood. Il laisse derrière lui sa fiancée, la starlette Leonore Lemmon, et des millions de fans sous le choc. Malgré les circonstances étranges de sa mort, la police clôt aussitôt l'affaire, mais la mère de George, Helen Bessolo, n'est pas décidée à s'en tenir là. Elle engage un détective privé, Louis Simo. Celui-ci découvre que la liaison torride entre Reeves et Toni, l'épouse d'Eddie Mannix, un cadre haut placé chez MGM, pourrait bien être la clé du meurtre. L'enquête de Simo va le conduire dans l'envers du décor de Hollywood et il va se rendre compte que la justice y règne plus sur les écrans que dans la vie. L'affaire implique beaucoup de monde et il n'en sortira pas indemne. George Reeves avait des secrets...",
+      "affiche": "https://image.tmdb.org/t/p/w342/3SoQK5qVu5XzOq4LY1NiFkwtpds.jpg",
+      "tmdbId": 1249,
+      "tmdbType": "movie",
+      "noteTmdb": 6.1,
+      "votesTmdb": 483,
+      "ajouteLe": "2026-12-29T08:53:54.653Z",
+      "notes": {},
+      "ajoutePar": "Martha"
     }
   ]
 }
