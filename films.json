@@ -650,7 +650,14 @@
       "noteTmdb": 6.1,
       "votesTmdb": 483,
       "ajouteLe": "2026-12-29T08:53:54.653Z",
-      "notes": {},
+      "notes": {
+        "Martha": {
+          "amusant": 0,
+          "angoissant": 2,
+          "emouvant": 3,
+          "general": 4
+        }
+      },
       "ajoutePar": "Martha"
     }
   ]
