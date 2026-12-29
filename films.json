@@ -208,6 +208,13 @@
           "angoissant": 2,
           "emouvant": 4,
           "general": 5
+        },
+        "Martha": {
+          "plaisant": 4,
+          "amusant": 3,
+          "angoissant": 1,
+          "emouvant": 5,
+          "general": 5
         }
       },
       "ajoutePar": "Stéphane"
