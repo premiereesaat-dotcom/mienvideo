@@ -35,6 +35,12 @@
           "amusant": 5,
           "emouvant": 3,
           "general": 4
+        },
+        "Martha": {
+          "plaisant": 5,
+          "amusant": 5,
+          "emouvant": 5,
+          "general": 5
         }
       },
       "ajoutePar": "Stéphane"
