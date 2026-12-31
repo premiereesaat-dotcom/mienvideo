@@ -720,6 +720,27 @@
         }
       },
       "ajoutePar": "Martha"
+    },
+    {
+      "id": "fmybdjlim96q9i",
+      "titre": "Once Upon a Time in... Hollywood",
+      "format": "DVD",
+      "type": "film",
+      "annee": 2019,
+      "titreOriginal": "Once Upon a Time in... Hollywood",
+      "duree": 162,
+      "realisateur": "Quentin Tarantino",
+      "genres": "Comédie, Drame, Thriller",
+      "acteurs": "Leonardo DiCaprio, Brad Pitt, Margot Robbie, Emile Hirsch, Margaret Qualley",
+      "synopsis": "En 1969, Rick Dalton – star déclinante d'une série télévisée de western – et Cliff Booth – sa doublure de toujours – assistent à la métamorphose artistique d'un Hollywood qu'ils ne reconnaissent plus du tout en essayant de relancer leurs carrières.",
+      "affiche": "https://image.tmdb.org/t/p/w342/gG5J1KW2Gzj0Sz7al1mGkhXLSoB.jpg",
+      "tmdbId": 466272,
+      "tmdbType": "movie",
+      "noteTmdb": 7.4,
+      "votesTmdb": 15855,
+      "ajouteLe": "2026-12-31T09:41:26.830Z",
+      "notes": {},
+      "ajoutePar": "Martha"
     }
   ]
 }
