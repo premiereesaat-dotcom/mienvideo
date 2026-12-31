@@ -691,6 +691,27 @@
         }
       },
       "ajoutePar": "Martha"
+    },
+    {
+      "id": "fmybdgipjkbotr",
+      "titre": "First Man - Le Premier Homme sur la Lune",
+      "format": "DVD",
+      "type": "film",
+      "annee": 2018,
+      "titreOriginal": "First Man",
+      "duree": 141,
+      "realisateur": "Damien Chazelle",
+      "genres": "Histoire, Drame",
+      "acteurs": "Ryan Gosling, Claire Foy, Jason Clarke, Kyle Chandler, Corey Stoll",
+      "synopsis": "L’histoire fascinante de la mission de la NASA d’envoyer un homme sur la lune, centrée sur Neil Armstrong et les années 1961‐1969. Inspiré du livre de James R. Hansen, le film explore les sacrifices et coûts – d’Armstrong et de la nation – d’une des plus dangereuses missions de l’Histoire.",
+      "affiche": "https://image.tmdb.org/t/p/w342/txUD2EzyNnPIX3dFb7jbKqAQTbm.jpg",
+      "tmdbId": 369972,
+      "tmdbType": "movie",
+      "noteTmdb": 7,
+      "votesTmdb": 5960,
+      "ajouteLe": "2026-12-31T09:39:03.223Z",
+      "notes": {},
+      "ajoutePar": "Martha"
     }
   ]
 }
